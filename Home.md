@@ -63,7 +63,7 @@ To do
 To Do
 * Start looking for papers for amplicons datasets- discuss with group in Slack (see some guidelines [here](https://github.com/lizsuter/MarineAnimalDisease/blob/master/PullingSRAdata.md))
   * Finalize dataset (with approval from me)
-* Start your github repo for the project by forking this one. Put links to your dataset’s Bioproject page (or similar) in the readme file
+* Start personalizing your MarineAnimalDisease repo by putting links to your dataset’s Bioproject page (or similar) in the readme file
 * Download and install cyberduck ([instructions](https://learning.cyverse.org/projects/data_store_guide/en/latest/step1.html)) 
 * Begin to download your dataset (fastq files) from SRA and import into Cyverse’s Data Store using Cyberduck. Share data folder with me in Cyverse. There are 3 options for this step:
   * If you have Conda, you can do this by cloning and following this example [Jupyter notebook](https://github.com/lizsuter/MarineAnimalDisease/blob/master/SRA_into_QIIME.ipynb) in your local Terminal. (NOTE: for QIIME2, you should follow the whole notebook. For DADA2, you do not need to do the final steps of making a manifest file).
