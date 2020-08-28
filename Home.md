@@ -25,6 +25,7 @@ Discussion
 ***
 
 To do
+* Clone the MarineAnimalDisease repo
 * Join [BVCN](https://biovcnet.github.io/)
 * Complete [BVCN UNIX tutorials](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-Unix) 1.1 and 1.2 (in Binder or locally)
 * Complete [BVCN R lessons](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-R) 1-2
