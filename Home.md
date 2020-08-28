@@ -1,6 +1,6 @@
 ## Welcome to the MarineAnimalDisease wiki!
 
-Here is a break down of the research steps for this project. As you move along, you can check off what is in progress and what is completed by adding items to this [Github Project board](https://github.com/users/lizsuter/projects/1)
+Here is a break down of the research steps for this project. As you move along, you can check off what is in progress and what is completed by adding items to the Project board (in the "Projects" tab above).
 
 ### Part 1: Introduction
 
