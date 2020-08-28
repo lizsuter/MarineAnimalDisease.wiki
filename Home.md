@@ -50,7 +50,7 @@ Discussion
 To do
 * Complete [BVCN R lessons](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-R) 3-5
 * Start lesson 3b of BVCN Amplicons in the Cyverse app, “rstudio-dada2-decipher” 
-* Start [BVCN Amplicons](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-Amplicons) lesson 3b, a tutorial using the analysis from [Happy Belly Bioinformatics](https://astrobiomike.github.io/amplicon/dada2_workflow_ex)
+* Complete [BVCN Amplicons](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-Amplicons) lesson 3b, a tutorial using the analysis from [Happy Belly Bioinformatics](https://astrobiomike.github.io/amplicon/dada2_workflow_ex)
   * Follow along with `Amplicons_Lesson_03b_cyverse.Rmd` to do the tutorial in Cyverse
   * See the Cyverse prereq video from lesson 3a for some tips on setting up in the Discovery Environment. 
   * Share analysis and data folder with me (Cyverse user name: esuter). Ask questions!
