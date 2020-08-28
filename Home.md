@@ -86,6 +86,6 @@ To Do
 To Do
 * Complete [BVCN R lessons](https://github.com/biovcnet/biovcnet.github.io/wiki/TOPIC%3A-R) lessons 6, 8a (skipping 7)
 * Start applying some of the R analyses to your own dataset (cleaning up count tables, making abundance plots, using ecological statistics to determine patterns)
-* I went through this entire process with an example dataset from Green et al. You can clone the [github repo](https://github.com/lizsuter/MarineAnimalDisease/tree/master/PRJNA421986_ElizabethSuter_PacificOyster) to use and modify the scripts. You can also follow along with the [full tutorial](https://lizsuter.github.io/files/PRJNA421986_PacificOyster_Dada2_postanalysis.html))
+  * I went through this entire process with an example dataset from Green et al. From this [directory](https://github.com/lizsuter/MarineAnimalDisease/tree/master/PRJNA421986_ElizabethSuter_PacificOyster) you can follow along and modify the scripts. You can also follow along with the full tutorial at this [site](https://lizsuter.github.io/files/PRJNA421986_PacificOyster_Dada2_postanalysis.html))
 * Write up research summary and make sure all data and documents you produced are available in a shared Cyverse folder. Final results files and script should be in a github repo
 
