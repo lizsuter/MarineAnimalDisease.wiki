@@ -2,12 +2,12 @@
 
 Here is a break down of the research steps for this project. As you move along, you can check off what is in progress and what is completed by adding items to the Project board (in the "Projects" tab above).
 
-Links
-* Part 1: Introduction
-* Part 2: Amplicon Pipeline Practice
-* Part 3: Getting Set Up
-* Part 4: Amplicon Pipeline Analysis
-* Part 5: Post-Analysis of Amplicon Pipeline Output [Ecological Analysis]
+* [Part 1: Introduction](https://github.com/lizsuter/MarineAnimalDisease/wiki#part-1-introduction)
+* [Part 2: Amplicon Pipeline Practice](https://github.com/lizsuter/MarineAnimalDisease/wiki#part-2-amplicon-pipeline-practice)
+* [Part 3: Getting Set Up](https://github.com/lizsuter/MarineAnimalDisease/wiki#part-3-getting-set-up)
+* [Part 4: Amplicon Pipeline Analysis](https://github.com/lizsuter/MarineAnimalDisease/wiki#part-4-amplicon-pipeline-analysis)
+* [Part 5: Post-Analysis of Amplicon Pipeline Output [Ecological Analysis]](https://github.com/lizsuter/MarineAnimalDisease/wiki#part-5-post-analysis-of-amplicon-pipeline-output-ecological-analysis)
+
 
 ### Part 1: Introduction
 
